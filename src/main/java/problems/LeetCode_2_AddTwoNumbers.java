@@ -1,5 +1,7 @@
 package problems;
 
+import tools.ListNode;
+
 // Unsolved
 public class LeetCode_2_AddTwoNumbers {
     /* You are given two non-empty linked lists representing two non-negative integers.
@@ -199,22 +201,5 @@ public class LeetCode_2_AddTwoNumbers {
         }
 
         return dummy.next;
-    }
-
-    public static class ListNode {
-        public int val;
-        public ListNode next;
-
-        public ListNode() {
-        }
-
-        public ListNode(int val) {
-            this.val = val;
-        }
-
-        public ListNode(int val, ListNode next) {
-            this.val = val;
-            this.next = next;
-        }
     }
 }
